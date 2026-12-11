@@ -28,12 +28,13 @@
 <div style="flex:1 1 440px;max-width:640px">
 <div class="eyebrow">Open source</div>
 <h1 class="h1">Built in the open.</h1>
-<p class="lead">Propane runs on open-source software that we build and maintain. Read it, fork it, or ship it inside your own app. Minion is the first project, and more will follow.</p>
-<div style="margin-top:36px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><a class="btn" href="https://github.com/bwowsersource" style="background:{{accent}};color:#1c0a10">View on GitHub</a><a class="link2" href="#minion">Meet Minion</a></div>
+<p class="lead">Propane runs on open-source software that we build and maintain. Read it, fork it, or ship it inside your own app. Minion is the first project, and published packages like <a href="https://www.npmjs.com/package/@bwowsersource/qdrant-edge-node" style="color:inherit;text-decoration:underline">qdrant-edge-node</a> sit alongside it.</p>
+<div style="margin-top:36px;display:flex;gap:16px;align-items:center;flex-wrap:wrap"><a class="btn" href="https://github.com/bwowsersource" style="background:{{accent}};color:#1c0a10">View on GitHub</a><a class="link2" href="#minion">Meet Minion</a><a class="link2" href="#qdrant-edge-node">Vector search for Node</a></div>
 </div>
 <div style="flex:1 1 440px;min-width:0">
 <div style="display:flex;flex-direction:column;gap:14px">
 <div class="layer"><span>Minion</span><span class="muted" style="font-size:14px">open inference engines + custom logic</span></div>
+<div class="layer"><span>qdrant-edge-node</span><span class="muted" style="font-size:14px">unofficial Qdrant Edge binding for Node.js</span></div>
 <div class="layer"><span>More to come</span><span class="muted" style="font-size:14px">new projects will land here</span></div>
 </div>
 </div>
@@ -44,7 +45,7 @@
 <div style="max-width:760px">
 <div class="eyebrow">Minion</div>
 <h2 class="h2">Many open engines. One runtime.</h2>
-<p class="lead">Minion is not an inference engine of its own. It gathers other open-source engines and adds the custom logic that runs them as one local runtime, on a desktop, a server, or inside your own product.</p>
+<p class="lead">Minion is not an inference engine of its own. It gathers other open-source engines and adds the custom logic that runs them as one local runtime, on a desktop, a server, or inside your own product. It is published on npm as <a href="https://www.npmjs.com/package/@bwowsersource/minion-hci-stack" style="color:inherit;text-decoration:underline"><code>@bwowsersource/minion-hci-stack</code></a> (Apache-2.0), with per-platform binaries as optional dependencies.</p>
 </div>
 <div style="margin-top:48px;display:flex;gap:24px;flex-wrap:wrap">
 <div class="card" style="flex:1 1 300px"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z"></path><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></div><div class="h3">Speech</div><p class="muted" style="margin:12px 0 0;font-size:17px">Wraps open-source speech-to-text, text-to-speech and voice-cloning engines — running on the machine, not a server.</p></div>
@@ -55,7 +56,24 @@
 <div class="card" style="flex:1 1 300px"><div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg></div><div class="h3">Custom logic</div><p class="muted" style="margin:12px 0 0;font-size:17px">Not just a bundle. Minion adds the custom logic — engine selection, scheduling, memory and a single API — that turns separate engines into one runtime.</p></div>
 </div>
 <p class="muted" style="margin:32px 0 0;max-width:760px;font-size:19px">Everything runs on your machine, so your voice and your screen never have to leave the device. Use the bundled model or bring your own.</p>
-<div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="https://github.com/bwowsersource/minion-hci-stack" style="background:#2b1019;color:#f7ebee">View Minion on GitHub</a></div>
+<pre style="margin:32px 0 0;max-width:760px;overflow-x:auto;background:#2b1019;border-radius:16px;padding:20px 24px;font-size:15px;line-height:1.6"><code>npm install <a href="https://www.npmjs.com/package/@bwowsersource/minion-hci-stack" style="color:inherit;text-decoration:underline">@bwowsersource/minion-hci-stack</a></code></pre>
+<div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="https://www.npmjs.com/package/@bwowsersource/minion-hci-stack" style="background:{{accent}};color:#1c0a10">View on npm</a><a class="btn" href="https://github.com/bwowsersource/minion-hci-stack" style="background:#2b1019;color:#f7ebee">View Minion on GitHub</a></div>
+</section>
+
+<section class="sec" id="qdrant-edge-node">
+<div style="max-width:760px">
+<div class="eyebrow">npm package</div>
+<h2 class="h2">qdrant-edge-node</h2>
+<p class="lead">An unofficial Node.js binding for <a href="https://qdrant.tech/documentation/edge/" style="color:inherit;text-decoration:underline">Qdrant Edge</a>, the in-process vector search engine. Run similarity search inside your own app, with no separate server to deploy. Published as <a href="https://www.npmjs.com/package/@bwowsersource/qdrant-edge-node" style="color:inherit;text-decoration:underline"><code>@bwowsersource/qdrant-edge-node</code></a> under Apache-2.0.</p>
+<p class="muted" style="margin:16px 0 0;font-size:17px">This is a community-maintained project. It is not affiliated with, endorsed by, or supported by Qdrant.</p>
+</div>
+<div style="margin-top:48px;display:flex;gap:24px;flex-wrap:wrap">
+<div class="card" style="flex:1 1 300px"><div class="h3">In-process</div><p class="muted" style="margin:12px 0 0;font-size:17px">Built with <a href="https://napi.rs/" style="color:inherit;text-decoration:underline">napi-rs</a> on the <a href="https://crates.io/crates/qdrant-edge" style="color:inherit;text-decoration:underline">qdrant-edge</a> crate. Vector search runs inside your Node process, on the device.</p></div>
+<div class="card" style="flex:1 1 300px"><div class="h3">Plain JSON, typed vectors</div><p class="muted" style="margin:12px 0 0;font-size:17px">Vectors cross the boundary as Float32Array. Config, payloads and filters are plain JSON.</p></div>
+<div class="card" style="flex:1 1 300px"><div class="h3">Prebuilt binaries</div><p class="muted" style="margin:12px 0 0;font-size:17px">Per-platform binaries ship as optional dependencies, so installing needs no Rust toolchain.</p></div>
+</div>
+<pre style="margin:32px 0 0;max-width:760px;overflow-x:auto;background:#2b1019;border-radius:16px;padding:20px 24px;font-size:15px;line-height:1.6"><code>npm install <a href="https://www.npmjs.com/package/@bwowsersource/qdrant-edge-node" style="color:inherit;text-decoration:underline">@bwowsersource/qdrant-edge-node</a></code></pre>
+<div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="https://www.npmjs.com/package/@bwowsersource/qdrant-edge-node" style="background:{{accent}};color:#1c0a10">View on npm</a><a class="btn" href="https://github.com/bwowsersource/minion-hci-stack" style="background:#2b1019;color:#f7ebee">View source</a></div>
 </section>
 
 <section class="sec">

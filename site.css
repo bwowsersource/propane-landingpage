@@ -67,3 +67,4 @@ a{color:inherit}
 .rot-track>span{display:block;height:1.04em;line-height:1.04}
 @keyframes rot{0.00%,13.67%{transform:translateY(-0.0000%)}16.67%,30.33%{transform:translateY(-14.2857%)}33.33%,47.00%{transform:translateY(-28.5714%)}50.00%,63.67%{transform:translateY(-42.8571%)}66.67%,80.33%{transform:translateY(-57.1429%)}83.33%,97.00%{transform:translateY(-71.4286%)}100%{transform:translateY(-85.7143%)}}
 @media (prefers-reduced-motion:reduce){.rot-track{animation:none}}
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
